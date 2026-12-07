@@ -1,7 +1,6 @@
-﻿using _AS2_08_.Scripts;
-using UnityEngine;
+﻿using UnityEngine;
 
-public struct Enemy : Character
+public struct Enemy : CharacterUnit
 {
     public string Name { get; set; }
     public Vector3 Position{ get; set; }

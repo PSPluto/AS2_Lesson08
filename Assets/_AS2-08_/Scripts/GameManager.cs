@@ -4,6 +4,7 @@ public class GameManager : MonoBehaviour
 {
     public Player PlayerInstance1;
     public Player PlayerInstance2;
+    public Game2.GameManager Game2Manager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
